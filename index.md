@@ -75,8 +75,8 @@ Participants are required to build models that can classify a given text as eith
 - **Saad Ezzini**, King Fahd University of Petroleum & Minerals 
 - **Irfan Ahmed**, King Fahd University of Petroleum & Minerals
 - **Salmane Chafik**, Mohammed VI Polytechnic University  
-- **Mo El-Haj**, VinUniversity  
 - **Shadi Abudalfa**, King Fahd University of Petroleum & Minerals  
+- **Mo El-Haj**, VinUniversity  
 - **Ahmed Abdelali**, HUMAIN  
 - **Mustafa Jarrar**, Hamad Bin Khalifa University / Birzeit University  
 - **Nadir Durrani**, HBKU, Qatar
