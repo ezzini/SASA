@@ -79,9 +79,9 @@ Participants are required to build models that can classify a given text as eith
 - **Mo El-Haj**, VinUniversity  
 - **Ahmed Abdelali**, HUMAIN  
 - **Mustafa Jarrar**, Hamad Bin Khalifa University / Birzeit University  
-- **Nadir Durrani**, HBKU, Qatar
-- **Hassan Sajjad**, Dalhousie University, Canada
-- **Farah Adeeba**, University of Massachusetts Amherst, USA  
+- **Nadir Durrani**, HBKU
+- **Hassan Sajjad**, Dalhousie University
+- **Farah Adeeba**, University of Massachusetts Amherst  
  
 
 ## 7. Participation Guidelines
