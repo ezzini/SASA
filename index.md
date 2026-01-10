@@ -63,12 +63,11 @@ Participants are required to build models that can classify a given text as eith
   - Secondary Metric: Accuracy.).
 
 ## 5. Tentative Timeline
-- **December 10, 2025**: Release of training data  
-- **December 25, 2025**: Release of test data  
-- **December 31, 2025**: End of evaluation cycle (test submissions close)  
-- **January 2, 2026**: Final results released  
-- **January 8, 2026**: Shared task papers due date  
-- **January 20, 2026**: Notification of acceptance  
+- **January 01, 2026**: Release of training data  
+- **January 10, 2026**: Release of test data  
+- **January 15, 2026**: End of evaluation cycle (test submissions close)  
+- **January 20, 2026**: Shared task papers due date  
+- **January 25, 2026**: Notification of acceptance  
 - **February 3, 2026**: Camera-ready versions due  
 - **March 24–29, 2026**: Workshop Dates [TBD]
 
